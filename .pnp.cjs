@@ -31,7 +31,7 @@ const RAW_RUNTIME_STATE =
           ["@actions/core", "npm:1.11.1"],\
           ["@actions/exec", "npm:1.1.1"],\
           ["@actions/http-client", "npm:2.2.3"],\
-          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:1.2.8"],\
+          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:2.0.0"],\
           ["@eslint/eslintrc", "npm:3.3.1"],\
           ["@eslint/js", "npm:9.24.0"],\
           ["@github/local-action", "npm:3.1.4"],\
@@ -1397,17 +1397,18 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@eslint/compat", [\
-      ["npm:1.2.8", {\
-        "packageLocation": "./.yarn/cache/@eslint-compat-npm-1.2.8-924778e318-1e004c6917.zip/node_modules/@eslint/compat/",\
+      ["npm:2.0.0", {\
+        "packageLocation": "./.yarn/cache/@eslint-compat-npm-2.0.0-75620fa055-ba848e8ea0.zip/node_modules/@eslint/compat/",\
         "packageDependencies": [\
-          ["@eslint/compat", "npm:1.2.8"]\
+          ["@eslint/compat", "npm:2.0.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:1.2.8", {\
-        "packageLocation": "./.yarn/__virtual__/@eslint-compat-virtual-bc196d29cb/0/cache/@eslint-compat-npm-1.2.8-924778e318-1e004c6917.zip/node_modules/@eslint/compat/",\
+      ["virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:2.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/@eslint-compat-virtual-c54a7a58f2/0/cache/@eslint-compat-npm-2.0.0-75620fa055-ba848e8ea0.zip/node_modules/@eslint/compat/",\
         "packageDependencies": [\
-          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:1.2.8"],\
+          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:2.0.0"],\
+          ["@eslint/core", "npm:1.0.0"],\
           ["@types/eslint", null],\
           ["eslint", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:9.24.0"]\
         ],\
@@ -1452,6 +1453,14 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@eslint-core-npm-0.13.0-53447b33b9-ba724a7df7.zip/node_modules/@eslint/core/",\
         "packageDependencies": [\
           ["@eslint/core", "npm:0.13.0"],\
+          ["@types/json-schema", "npm:7.0.15"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:1.0.0", {\
+        "packageLocation": "./.yarn/cache/@eslint-core-npm-1.0.0-2978d0dbb2-ce94edc4e7.zip/node_modules/@eslint/core/",\
+        "packageDependencies": [\
+          ["@eslint/core", "npm:1.0.0"],\
           ["@types/json-schema", "npm:7.0.15"]\
         ],\
         "linkType": "HARD"\
@@ -6505,7 +6514,7 @@ const RAW_RUNTIME_STATE =
           ["@actions/core", "npm:1.11.1"],\
           ["@actions/exec", "npm:1.1.1"],\
           ["@actions/http-client", "npm:2.2.3"],\
-          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:1.2.8"],\
+          ["@eslint/compat", "virtual:a59133a6dadb4ff966d945859a5d10274293674b98d179e45b03a1ec9fd8dae2335b282aaf5674147511706aa1349beeea01f754af67f0eac6bb6baa98e6d759#npm:2.0.0"],\
           ["@eslint/eslintrc", "npm:3.3.1"],\
           ["@eslint/js", "npm:9.24.0"],\
           ["@github/local-action", "npm:3.1.4"],\
